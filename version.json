@@ -1,7 +1,7 @@
 {
-  "versionCode": 110,
-  "versionName": "0.8.1",
-  "apk": "https://github.com/YN-TGS/SetoReader-app/releases/download/v0.8.1/SetoReader-0.8.1.apk",
-  "notas": "Al buscar, el cuadro del buscador queda en blanco: si te equivocas al escribir, escribes de nuevo sin borrar. El texto gris recuerda lo último que buscaste.",
-  "sha256": "405890f29a86c38f784306d78bc73af17c8a60187c8e8db95d955fcf55c9db67"
+  "versionCode": 111,
+  "versionName": "0.9.0",
+  "apk": "https://github.com/YN-TGS/SetoReader-app/releases/download/v0.9.0/SetoReader-0.9.0.apk",
+  "notas": "Sincronización en vivo: lo que lees en el PC o en otro celular llega solo en segundos, sin tocar «Sincronizar». Búsqueda en fuentes más rápida.",
+  "sha256": "6eabf5036b23387962bf5f8f1a22a5914d3fba537f9e7dfaf5a66446395663c6"
 }
