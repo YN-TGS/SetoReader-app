@@ -1,7 +1,7 @@
 {
-  "versionCode": 112,
-  "versionName": "0.9.1",
-  "apk": "https://github.com/YN-TGS/SetoReader-app/releases/download/v0.9.1/SetoReader-0.9.1.apk",
-  "notas": "En celulares Xiaomi y POCO la actualización ya no se queda esperando: el instalador se abre desde Descargas y SetoReader se cierra sola para dejarlo trabajar.",
-  "sha256": "d64b2558245854176d70ee159ed93a1fc2c0f580ebb62296e547aa2e8c9f6ba8"
+  "versionCode": 113,
+  "versionName": "0.9.2",
+  "apk": "https://github.com/YN-TGS/SetoReader-app/releases/download/v0.9.2/SetoReader-0.9.2.apk",
+  "notas": "Si el teléfono detiene una actualización, SetoReader ahora te dice por qué en vez de quedarse esperando. Sigue lo de la 0.9.1 para Xiaomi y POCO.",
+  "sha256": "68c4ae3738960e446be4b7428074a8d4fbaa9b6084d108f2a11674a0e9de378b"
 }
