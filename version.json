@@ -1,7 +1,7 @@
 {
-  "versionCode": 113,
-  "versionName": "0.9.2",
-  "apk": "https://github.com/YN-TGS/SetoReader-app/releases/download/v0.9.2/SetoReader-0.9.2.apk",
-  "notas": "Si el teléfono detiene una actualización, SetoReader ahora te dice por qué en vez de quedarse esperando. Sigue lo de la 0.9.1 para Xiaomi y POCO.",
-  "sha256": "68c4ae3738960e446be4b7428074a8d4fbaa9b6084d108f2a11674a0e9de378b"
+  "versionCode": 114,
+  "versionName": "0.9.3",
+  "apk": "https://github.com/YN-TGS/SetoReader-app/releases/download/v0.9.3/SetoReader-0.9.3.apk",
+  "notas": "Si cambias una serie de fuente en un equipo (celular o PC), tus otros equipos la cambian solos a la misma fuente, conservando lo leído.",
+  "sha256": "6cef7b2e9f7be106d34e71ada97863478a9f08896d0c523febe0453195510fe5"
 }
